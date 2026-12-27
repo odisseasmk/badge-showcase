@@ -2,7 +2,9 @@
 
 # 🎨 GitHub Badge & Button Showcase
 
-A cheat sheet of buttons and badges you can drop into any README. Copy the Markdown under each example.
+A reference for adding GitHub badges and link buttons to a README. Each example includes rendered output and Markdown you can copy.
+
+Copy a snippet from below, replace the example account, repository, or destination with your own, and preview it on GitHub. Give each badge meaningful alt text and check that clickable badges point to the intended destination.
 
 </div>
 
